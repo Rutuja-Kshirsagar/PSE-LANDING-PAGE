@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Premier Schools Exhibition - Discover top schools and educational opportunities">
+  <title>Premier Schools Exhibition</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
+  <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap)" rel="stylesheet">
+</head>
+<body>
+  <!-- Skip to main content link for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header__container">
+      <a href="/" class="header__logo" aria-label="Premier Schools Exhibition Home">
+        <img src="images/logo.svg" alt="PSE Logo" width="150" height="50">
+      </a>
+      <nav class="header__nav" aria-label="Main navigation">
+        <button class="header__menu-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Toggle menu">
+          <span class="header__menu-icon"></span>
+        </button>
+        <ul id="main-menu" class="header__menu">
+          <li><a href="#about" class="header__link">About</a></li>
+          <li><a href="#schools" class="header__link">Schools</a></li>
+          <li><a href="#exhibition" class="header__link">Exhibition</a></li>
+          <li><a href="#contact" class="header__link">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#register" class="header__cta button button--primary">Register Now</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section with Dual-Axis Slider -->
+    <section class="hero" aria-label="Featured highlights">
+      <div class="hero__slider" role="region" aria-roledescription="carousel" aria-label="Hero slideshow">
+        <div class="hero__slider-container">
+          <div class="hero__slides-wrapper">
+            <!-- Slides populated via JS or static -->
+            <div class="hero__slide" role="group" aria-roledescription="slide" aria-label="1 of 4">
+              <div class="hero__content">
+                <h1 class="hero__title">Premier Schools Exhibition 2026</h1>
+                <p class="hero__subtitle">Discover the best educational opportunities for your child</p>
+                <a href="#register" class="button button--primary button--large">Register Now</a>
+              </div>
+              <div class="hero__image">
+                <img src="images/hero-1.jpg" alt="Students engaged in learning activities" loading="eager">
+              </div>
+            </div>
+            <div class="hero__slide" role="group" aria-roledescription="slide" aria-label="2 of 4">
+              <div class="hero__content">
+                <h2 class="hero__title">Meet Top Schools</h2>
+                <p class="hero__subtitle">Connect with leading educational institutions</p>
+                <a href="#schools" class="button button--primary button--large">Explore Schools</a>
+              </div>
+              <div class="hero__image">
+                <img src="images/hero-2.jpg" alt="School exhibition booth with visitors" loading="lazy">
+              </div>
+            </div>
+            <div class="hero__slide" role="group" aria-roledescription="slide" aria-label="3 of 4">
+              <div class="hero__content">
+                <h2 class="hero__title">Interactive Sessions</h2>
+                <p class="hero__subtitle">Engage with educators and admissions teams</p>
+                <a href="#exhibition" class="button button--primary button--large">View Schedule</a>
+              </div>
+              <div class="hero__image">
+                <img src="images/hero-3.jpg" alt="Interactive session with parents and educators" loading="lazy">
+              </div>
+            </div>
+            <div class="hero__slide" role="group" aria-roledescription="slide" aria-label="4 of 4">
+              <div class="hero__content">
+                <h2 class="hero__title">Shape Their Future</h2>
+                <p class="hero__subtitle">Make informed decisions for your child's education</p>
+                <a href="#contact" class="button button--primary button--large">Get Started</a>
+              </div>
+              <div class="hero__image">
+                <img src="images/hero-4.jpg" alt="Happy family at school exhibition" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="hero__controls">
+          <button class="hero__arrow hero__arrow--prev" aria-label="Previous slide">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="15,18 9,12 15,6"></polyline>
+            </svg>
+          </button>
+          <button class="hero__arrow hero__arrow--next" aria-label="Next slide">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="9,6 15,12 9,18"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Vertical Navigation Dots -->
+        <div class="hero__pagination" role="tablist" aria-label="Slide navigation">
+          <button class="hero__dot hero__dot--active" role="tab" aria-selected="true" aria-label="Go to slide 1" data-slide="0"></button>
+          <button class="hero__dot" role="tab" aria-selected="false" aria-label="Go to slide 2" data-slide="1"></button>
+          <button class="hero__dot" role="tab" aria-selected="false" aria-label="Go to slide 3" data-slide="2"></button>
+          <button class="hero__dot" role="tab" aria-selected="false" aria-label="Go to slide 4" data-slide="3"></button>
+        </div>
+
+        <!-- Play/Pause Control -->
+        <button class="hero__play-pause" aria-label="Pause slideshow" data-playing="true">
+          <svg class="hero__icon-pause" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <rect x="6" y="4" width="4" height="16"></rect>
+            <rect x="14" y="4" width="4" height="16"></rect>
+          </svg>
+          <svg class="hero__icon-play" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="display:none;">
+            <polygon points="5,3 19,12 5,21"></polygon>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- Participating Schools Logos -->
+    <section class="logos" aria-label="Participating schools">
+      <div class="logos__container">
+        <h2 class="logos__title">Participating Schools</h2>
+        
+        <!-- Row 1: Left to Right -->
+        <div class="logos__track-wrapper">
+          <div class="logos__track logos__track--ltr" aria-label="School logos marquee">
+            <div class="logos__items">
+              <div class="logos__item"><img src="images/school-logo-1.png" alt="School One"></div>
+              <div class="logos__item"><img src="images/school-logo-2.png" alt="School Two"></div>
+              <div class="logos__item"><img src="images/school-logo-3.png" alt="School Three"></div>
+              <div class="logos__item"><img src="images/school-logo-4.png" alt="School Four"></div>
+              <div class="logos__item"><img src="images/school-logo-5.png" alt="School Five"></div>
+              <div class="logos__item"><img src="images/school-logo-6.png" alt="School Six"></div>
+              <div class="logos__item"><img src="images/school-logo-7.png" alt="School Seven"></div>
+              <div class="logos__item"><img src="images/school-logo-8.png" alt="School Eight"></div>
+            </div>
+            <!-- Duplicate for seamless loop -->
+            <div class="logos__items" aria-hidden="true">
+              <div class="logos__item"><img src="images/school-logo-1.png" alt=""></div>
+              <div class="logos__item"><img src="images/school-logo-2.png" alt=""></div>
+              <div class="logos__item"><img src="images/school-logo-3.png" alt=""></div>
+              <div class="logos__item"><img src="images/school-logo-4.png" alt=""></div>
+              <div class="logos__item"><img src="images/school-logo-5.png" alt=""></div>
+              <div class="logos__item"><img src="images/school-logo-6.png" alt=""></div>
+              <div class="logos__item"><img src="images/school-logo-7.png" alt=""></div>
+              <div class="logos__item"><img src="images/school-logo-8.png" alt=""></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2: Right to Left -->
+        <div class="logos__track-wrapper">
+          <div class="logos__track logos__track--rtl" aria-label="School logos marquee">
+            <div class="logos__items">
+              <div class="logos__item"><img src="images/school-logo-9.png" alt="School Nine"></div>
+              <div class="logos__item"><img src="images/school-logo-10.png" alt="School Ten"></div>
+              <div class="logos__item"><img src="images/school-logo-11.png" alt="School Eleven"></div>
+              <div class="logos__item"><img src="images/school-logo-12.png" alt="School Twelve"></div>
+              <div class="logos__item"><img src="images/school-logo-13.png" alt="School Thirteen"></div>
+              <div class="logos__item"><img src="images/school-logo-14.png" alt="School Fourteen"></div>
+              <div class="logos__item"><img src="images/school-logo-15.png" alt="School Fifteen"></div>
+              <div class="logos__item"><img src="images/school-logo-16.png" alt="School Sixteen"></div>
+            </div>
+            <!-- Duplicate for seamless loop -->
+            <div class="logos__items" aria-hidden="true">
+              <div class="logos__item"><img src="images/school-logo-9.png" alt=""></div>
+              <div class="logos__item"><img src="images/school-logo-10.png" alt=""></div>
+              <div class="logos__item"><img src="images/school-logo-11.png" alt=""></div>
+              <div class="logos__item"><img src="images/school-logo-12.png" alt=""></div>
+              <div class="logos__item"><img src="images/school-logo-13.png" alt=""></div>
+              <div class="logos__item"><img src="images/school-logo-14.png" alt=""></div>
+              <div class="logos__item"><img src="images/school-logo-15.png" alt=""></div>
+              <div class="logos__item"><img src="images/school-logo-16.png" alt=""></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Choose the School Section -->
+    <section id="schools" class="schools">
+      <div class="schools__container">
+        <h2 class="schools__title">Choose the School</h2>
+        <p class="schools__subtitle">Explore top educational institutions participating in the exhibition</p>
+
+        <div class="schools__grid">
+          <article class="school-card">
+            <div class="school-card__image">
+              <img src="images/school-1.jpg" alt="International Academy campus" loading="lazy">
+            </div>
+            <div class="school-card__content">
+              <h3 class="school-card__title">International Academy</h3>
+              <p class="school-card__description">World-class education with IB curriculum and modern facilities.</p>
+              <ul class="school-card__features">
+                <li>IB Curriculum</li>
+                <li>Sports Complex</li>
+                <li>Arts Program</li>
+              </ul>
+              <a href="#" class="button button--secondary">Learn More</a>
+            </div>
+          </article>
+
+          <article class="school-card">
+            <div class="school-card__image">
+              <img src="images/school-2.jpg" alt="Green Valley School campus" loading="lazy">
+            </div>
+            <div class="school-card__content">
+              <h3 class="school-card__title">Green Valley School</h3>
+              <p class="school-card__description">Nurturing creativity and excellence in a green environment.</p>
+              <ul class="school-card__features">
+                <li>CBSE Board</li>
+                <li>Eco Campus</li>
+                <li>STEM Focus</li>
+              </ul>
+              <a href="#" class="button button--secondary">Learn More</a>
+            </div>
+          </article>
+
+          <article class="school-card">
+            <div class="school-card__image">
+              <img src="images/school-3.jpg" alt="Heritage Public School campus" loading="lazy">
+            </div>
+            <div class="school-card__content">
+              <h3 class="school-card__title">Heritage Public School</h3>
+              <p class="school-card__description">Traditional values combined with modern teaching methods.</p>
+              <ul class="school-card__features">
+                <li>ICSE Board</li>
+                <li>Cultural Arts</li>
+                <li>Leadership</li>
+              </ul>
+              <a href="#" class="button button--secondary">Learn More</a>
+            </div>
+          </article>
+
+          <article class="school-card">
+            <div class="school-card__image">
+              <img src="images/school-4.jpg" alt="Future Leaders Institute campus" loading="lazy">
+            </div>
+            <div class="school-card__content">
+              <h3 class="school-card__title">Future Leaders Institute</h3>
+              <p class="school-card__description">Preparing students for tomorrow's challenges today.</p>
+              <ul class="school-card__features">
+                <li>Cambridge</li>
+                <li>Robotics Lab</li>
+                <li>Global Exchange</li>
+              </ul>
+              <a href="#" class="button button--secondary">Learn More</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Mobile Slider Pagination -->
+        <div class="schools__pagination" role="tablist" aria-label="School cards navigation">
+          <button class="schools__dot schools__dot--active" role="tab" aria-selected="true" aria-label="Go to school 1" data-slide="0"></button>
+          <button class="schools__dot" role="tab" aria-selected="false" aria-label="Go to school 2" data-slide="1"></button>
+          <button class="schools__dot" role="tab" aria-selected="false" aria-label="Go to school 3" data-slide="2"></button>
+          <button class="schools__dot" role="tab" aria-selected="false" aria-label="Go to school 4" data-slide="3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exhibition Section -->
+    <section id="exhibition" class="exhibition" aria-label="Exhibition highlights">
+      <div class="exhibition__container">
+        <h2 class="exhibition__title">Exhibition Highlights</h2>
+        <p class="exhibition__subtitle">Discover what awaits you at the Premier Schools Exhibition</p>
+
+        <div class="exhibition__slider" role="region" aria-roledescription="carousel" aria-label="Exhibition highlights slideshow">
+          <div class="exhibition__track">
+            <article class="exhibition__card" role="group" aria-roledescription="slide">
+              <div class="exhibition__card-image">
+                <img src="images/exhibit-1.jpg" alt="Live admissions counseling session" loading="lazy">
+              </div>
+              <div class="exhibition__card-content">
+                <h3 class="exhibition__card-title">Live Counseling</h3>
+                <p class="exhibition__card-text">One-on-one sessions with admissions counselors from top schools.</p>
+              </div>
+            </article>
+
+            <article class="exhibition__card" role="group" aria-roledescription="slide">
+              <div class="exhibition__card-image">
+                <img src="images/exhibit-2.jpg" alt="Interactive workshop for students" loading="lazy">
+              </div>
+              <div class="exhibition__card-content">
+                <h3 class="exhibition__card-title">Interactive Workshops</h3>
+                <p class="exhibition__card-text">Hands-on activities and demonstrations for students of all ages.</p>
+              </div>
+            </article>
+
+            <article class="exhibition__card" role="group" aria-roledescription="slide">
+              <div class="exhibition__card-image">
+                <img src="images/exhibit-3.jpg" alt="Virtual reality campus tour" loading="lazy">
+              </div>
+              <div class="exhibition__card-content">
+                <h3 class="exhibition__card-title">Virtual Campus Tours</h3>
+                <p class="exhibition__card-text">Experience campuses through immersive VR technology.</p>
+              </div>
+            </article>
+
+            <article class="exhibition__card" role="group" aria-roledescription="slide">
+              <div class="exhibition__card-image">
+                <img src="images/exhibit-4.jpg" alt="Scholarship information booth" loading="lazy">
+              </div>
+              <div class="exhibition__card-content">
+                <h3 class="exhibition__card-title">Scholarship Info</h3>
+                <p class="exhibition__card-text">Learn about financial aid and scholarship opportunities.</p>
+              </div>
+            </article>
+
+            <article class="exhibition__card" role="group" aria-roledescription="slide">
+              <div class="exhibition__card-image">
+                <img src="images/exhibit-5.jpg" alt="Expert panel discussion" loading="lazy">
+              </div>
+              <div class="exhibition__card-content">
+                <h3 class="exhibition__card-title">Expert Panels</h3>
+                <p class="exhibition__card-text">Insights from education experts and industry leaders.</p>
+              </div>
+            </article>
+
+            <article class="exhibition__card" role="group" aria-roledescription="slide">
+              <div class="exhibition__card-image">
+                <img src="images/exhibit-6.jpg" alt="Student performances and activities" loading="lazy">
+              </div>
+              <div class="exhibition__card-content">
+                <h3 class="exhibition__card-title">Student Showcase</h3>
+                <p class="exhibition__card-text">Performances and project displays by talented students.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Exhibition Slider Controls -->
+          <div class="exhibition__controls">
+            <button class="exhibition__arrow exhibition__arrow--prev" aria-label="Previous highlights">
+              <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15,18 9,12 15,6"></polyline>
+              </svg>
+            </button>
+            <button class="exhibition__arrow exhibition__arrow--next" aria-label="Next highlights">
+              <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9,6 15,12 9,18"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <div class="exhibition__pagination" role="tablist" aria-label="Exhibition slide navigation"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Registration CTA Section -->
+    <section id="register" class="cta">
+      <div class="cta__container">
+        <h2 class="cta__title">Ready to Explore?</h2>
+        <p class="cta__text">Register now to secure your spot at the Premier Schools Exhibition 2026</p>
+        <form class="cta__form" action="#" method="POST">
+          <div class="cta__form-group">
+            <label for="email" class="visually-hidden">Email address</label>
+            <input type="email" id="email" name="email" class="cta__input" placeholder="Enter your email" required aria-describedby="email-hint">
+            <span id="email-hint" class="visually-hidden">We'll send you event details and updates</span>
+          </div>
+          <button type="submit" class="button button--primary button--large">Register Now</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="footer__container">
+      <div class="footer__brand">
+        <img src="images/logo-white.svg" alt="PSE Logo" width="120" height="40">
+        <p class="footer__tagline">Connecting families with premier education</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <div class="footer__column">
+          <h3 class="footer__heading">Quick Links</h3>
+          <ul class="footer__list">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#schools">Schools</a></li>
+            <li><a href="#exhibition">Exhibition</a></li>
+            <li><a href="#register">Register</a></li>
+          </ul>
+        </div>
+        <div class="footer__column">
+          <h3 class="footer__heading">Contact</h3>
+          <ul class="footer__list">
+            <li><a href="mailto:info@pse2026.com">info@pse2026.com</a></li>
+            <li><a href="tel:+911234567890">+91 123 456 7890</a></li>
+            <li>New Delhi, India</li>
+          </ul>
+        </div>
+        <div class="footer__column">
+          <h3 class="footer__heading">Follow Us</h3>
+          <ul class="footer__social">
+            <li><a href="#" aria-label="Facebook"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a></li>
+            <li><a href="#" aria-label="Twitter"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a></li>
+            <li><a href="#" aria-label="Instagram"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></li>
+            <li><a href="#" aria-label="LinkedIn"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z"/></svg></a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Premier Schools Exhibition. All rights reserved.</p>
+        <ul class="footer__legal">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
